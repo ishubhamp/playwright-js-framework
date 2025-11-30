@@ -1,0 +1,34 @@
+{
+  "name": "playwright-js-framework",
+  "version": "1.0.0",
+  "description": "Playwright automation framework in JavaScript with POM, API, and DB support",
+  "main": "index.js",
+  "scripts": {
+    "test": "npx playwright test",
+    "test:ui": "npx playwright test tests/ui",
+    "test:api": "npx playwright test tests/api",
+    "test:db": "npx playwright test tests/db",
+    "test:all": "npx playwright test",
+    "record": "npx playwright codegen",
+    "lint": "eslint .",
+    "format": "prettier --write ."
+  },
+  "keywords": [
+    "playwright",
+    "automation",
+    "testing",
+    "javascript"
+  ],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@playwright/test": "^1.40.0",
+    "eslint": "^8.56.0",
+    "eslint-plugin-playwright": "^0.20.0",
+    "prettier": "^3.1.1",
+    "dotenv": "^16.3.1"
+  },
+  "dependencies": {
+    "pg": "^8.11.3"
+  }
+}
