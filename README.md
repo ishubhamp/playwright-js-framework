@@ -1,4 +1,4 @@
-# Playwright Automation Framework
+# Playwright Automation Framework 
 
 This is a comprehensive automation framework using [Playwright](https://playwright.dev/) with JavaScript. It supports UI, API, and Database testing within a single repository.
 
